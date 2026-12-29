@@ -81,6 +81,16 @@ export default class AutoLockSettingsPage extends Component<IAttrs> {
 
           <SaveButton loading={this.loading} />
         </form>
+
+        <p style={{ marginTop: '24px', fontSize: '12px', opacity: 0.8, lineHeight: 1.7 }}>
+          Flarum AutoLock · 作者 LiuFenCN（六六） · 仓库{' '}
+          <a href="https://github.com/LiuFenCN/flarum-autolock" target="_blank" rel="noopener noreferrer">
+            github.com/LiuFenCN/flarum-autolock
+          </a>{' '}
+          · 联系 <a href="mailto:792818521@qq.com">792818521@qq.com</a>
+          <br />
+          许可：LiuFenCN NonCommercial Attribution License 1.0（非商业免费；商业使用需取得书面授权）
+        </p>
       </div>
     ];
   }
